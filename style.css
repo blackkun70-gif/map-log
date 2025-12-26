@@ -1,0 +1,53 @@
+html, body {
+  margin: 0;
+  height: 100%;
+  font-family: system-ui, sans-serif;
+}
+
+#app {
+  display: flex;
+  height: 100vh;
+}
+
+#map {
+  flex: 3;
+  height: 100vh;   /* IMPORTANT */
+}
+
+
+#panel {
+  flex: 1;
+  padding: 20px;
+  background: #ffffff;
+  border-left: 1px solid #ddd;
+}
+
+h2 {
+  margin-top: 0;
+}
+
+select, button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button.reset {
+  background: #e5e7eb;
+  color: #111;
+}
+
+pre {
+  background: #f8fafc;
+  padding: 10px;
+  margin-top: 15px;
+  font-size: 13px;
+}

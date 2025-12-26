@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Search Visualizer | CS-415</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Leaflet -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="app">
+  <div id="map"></div>
+
+  <div id="panel">
+    <h2>AI Search Visualizer</h2>
+
+    <select id="algo">
+      <option value="bfs">Breadth First Search</option>
+      <option value="dfs">Depth First Search</option>
+      <option value="ucs">Uniform Cost Search</option>
+    </select>
+
+    <button onclick="startSearch()">Start</button>
+    <button class="reset" onclick="resetAll()">Reset</button>
+
+    <pre id="output">Click two cities on the map</pre>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
